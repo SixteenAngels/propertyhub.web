@@ -1,0 +1,447 @@
+PropertyHub - Role-Based User Interface Description
+=================================================
+
+This document describes how the PropertyHub real estate marketplace application appears and functions for each user role, detailing the specific interfaces, permissions, and features available to different user types.
+
+## Application Overview
+PropertyHub is a comprehensive real estate marketplace platform similar to Airbnb, designed for buying, renting, and leasing properties including houses, lands, and shops in Ghana. The platform features role-based access control with four distinct user types, each with tailored interfaces and capabilities.
+
+## User Roles and Access Levels
+1. **User** (Level 1) - Basic property browsers and renters
+2. **Host** (Level 2) - Property owners and managers  
+3. **Manager** (Level 3) - Property management professionals
+4. **Admin** (Level 4) - Platform administrators
+
+---
+
+## 1. USER ROLE - Basic Property Browser/Renter
+**Target Audience:** Individuals looking to rent, buy, or lease properties
+
+### MAIN INTERFACE:
+**Header Navigation:**
+- Home
+- Properties (Marketplace)
+- Dashboard
+- Chat
+- Demo
+- Profile Settings button (gear icon)
+- User name and role display
+- Logout button
+
+**Home/Marketplace View:**
+- Hero section with "Find Your Perfect Property" headline
+- Search bar with autocomplete and smart suggestions
+- Advanced filters button with badge indicator when active
+- Property count display ("X properties found")
+- View mode toggles (grid/list/map views)
+- Property cards showing:
+  * High-quality property images
+  * Property title and description
+  * Location with map pin icon
+  * Price in GHS with original price strikethrough if discounted
+  * Bedrooms, bathrooms, and area details
+  * Star ratings and reviews count
+  * Heart icon for favorites (like/unlike)
+  * Building icon for saved properties
+  * "View Details" button
+  * Featured/Verified/Instant Book badges
+
+**Advanced Search & Filters:**
+- Text search with autocomplete
+- Property type filters (House, Apartment, Shop, Land, etc.)
+- Category selection
+- Price range slider (0-2000 GHS)
+- Location selection
+- Amenities checklist (WiFi, Parking, Pool, etc.)
+- Bedroom/bathroom selectors
+- Special features toggles (Pet Friendly, Instant Book)
+- Quick filter chips
+- Saved searches functionality
+
+**Property Details View:**
+- Full-screen image gallery with navigation
+- Comprehensive property information
+- Owner profile with verification status
+- Contact owner options (Message, Call, Email)
+- Interactive map with property location
+- Amenities and features lists
+- Availability calendar
+- Pricing breakdown
+- House rules and policies
+- Reviews and ratings section
+- Book Now button with secure payment
+- Share and save options
+
+**Dashboard:**
+- Welcome message with user avatar
+- Personal statistics:
+  * Total properties viewed
+  * Properties liked/saved
+  * Active bookings
+- Quick access cards:
+  * Saved Properties
+  * Recent Views
+  * Booking History
+  * Payment History
+- Activity feed
+- Recommendations based on preferences
+
+**Chat System:**
+- Real-time messaging with property owners
+- Property inquiry conversations
+- End-to-end encryption indicator
+- Voice message capabilities
+- File sharing for documents
+- Read receipts and typing indicators
+- Chat history and search
+
+**Profile Settings:**
+- Personal information management
+- Profile photo upload
+- Contact details
+- Notification preferences
+- Payment methods
+- Security settings (2FA)
+- Privacy controls
+- Language and currency selection
+
+### PERMISSIONS & RESTRICTIONS:
+✅ Browse all properties
+✅ Search and filter properties
+✅ View property details
+✅ Contact property owners
+✅ Like and save properties
+✅ Book properties with payment
+✅ Chat with hosts and managers
+✅ Manage personal profile
+✅ View booking history
+❌ Upload/manage properties
+❌ Access admin features
+❌ Moderate chats
+❌ View analytics/reports
+
+---
+
+## 2. HOST ROLE - Property Owner/Manager
+**Target Audience:** Property owners, real estate agents, small-scale property managers
+
+### ADDITIONAL INTERFACE ELEMENTS:
+**Enhanced Header Navigation:**
+- All User role navigation items PLUS:
+- "Manage Properties" section
+- Enhanced dashboard with property management tools
+
+**Property Management Dashboard:**
+- Property portfolio overview
+- Revenue analytics with charts
+- Booking calendar management
+- Guest communication center
+- Performance metrics:
+  * Occupancy rates
+  * Revenue trends
+  * Guest ratings
+  * Response times
+- Quick action buttons:
+  * Add New Property
+  * Bulk Edit Properties
+  * Export Reports
+
+**Property Upload Manager:**
+- Multi-step property creation wizard:
+  1. Basic Information (title, description, type)
+  2. Location & Address
+  3. Property Details (bedrooms, bathrooms, area)
+  4. Amenities & Features selection
+  5. High-quality image upload (multiple photos)
+  6. Pricing & Availability
+  7. House Rules & Policies
+  8. Review & Publish
+- Image optimization and management
+- Virtual tour upload capability
+- Instant preview functionality
+
+**Enhanced Property Management:**
+- Property list with status indicators (Active, Draft, Suspended)
+- Quick edit capabilities
+- Performance analytics per property:
+  * Views, likes, saves
+  * Booking conversion rates
+  * Revenue generated
+  * Guest satisfaction scores
+- Bulk operations (edit pricing, update availability)
+- Property comparison tools
+- SEO optimization suggestions
+
+**Advanced Analytics:**
+- Revenue dashboard with trends
+- Booking analytics
+- Guest demographics
+- Market comparison data
+- Seasonal performance insights
+- Profit/loss statements
+- Tax reporting assistance
+
+**Guest Communication Hub:**
+- Centralized messaging system
+- Automated response templates
+- Guest screening tools
+- Review management
+- Dispute resolution interface
+
+### PERMISSIONS & ENHANCEMENTS:
+✅ All User permissions PLUS:
+✅ Upload and manage properties
+✅ Access property analytics
+✅ Manage bookings and calendar
+✅ Set pricing and availability
+✅ Communicate with guests
+✅ Generate property reports
+✅ Access host resources and training
+❌ Admin panel access
+❌ Platform-wide moderation
+❌ User management
+❌ System configuration
+
+---
+
+## 3. MANAGER ROLE - Professional Property Manager
+**Target Audience:** Property management companies, real estate professionals managing multiple properties
+
+### ADDITIONAL INTERFACE ELEMENTS:
+**Advanced Management Dashboard:**
+- Multi-property portfolio overview
+- Cross-property analytics
+- Team management interface
+- Client property management
+- Advanced reporting system
+- Bulk operations across properties
+
+**Chat Moderation System:**
+- Monitor chat conversations
+- Assign chats to team members
+- Escalation management
+- Automated moderation tools
+- Response time tracking
+- Quality assurance metrics
+
+**Enhanced Analytics & Reporting:**
+- Portfolio performance metrics
+- Market analysis tools
+- Competitive pricing intelligence
+- Occupancy optimization
+- Revenue management suggestions
+- Custom report generation
+- White-label client reports
+
+**Team Management:**
+- Staff assignment to properties
+- Role-based permissions for team
+- Performance tracking
+- Training resource access
+- Communication tools
+
+**Client Portal:**
+- Property owner interfaces
+- Financial reporting
+- Maintenance coordination
+- Guest relations management
+
+### PERMISSIONS & ENHANCEMENTS:
+✅ All Host permissions PLUS:
+✅ Manage multiple client properties
+✅ Chat moderation and assignment
+✅ Team management capabilities
+✅ Advanced analytics and reporting
+✅ Bulk operations across portfolios
+✅ Client portal management
+❌ Platform administration
+❌ User role management
+❌ System-wide configuration
+
+---
+
+## 4. ADMIN ROLE - Platform Administrator
+**Target Audience:** PropertyHub platform administrators and technical staff
+
+### COMPREHENSIVE ADMIN INTERFACE:
+**Admin Dashboard:**
+- Platform-wide statistics and KPIs
+- System health monitoring
+- User activity analytics
+- Revenue and transaction oversight
+- Real-time platform metrics
+- Security monitoring dashboard
+
+**User Management System:**
+- Complete user database access
+- Role assignment and modification
+- Account verification and suspension
+- User support ticket system
+- Bulk user operations
+- Advanced user search and filtering
+
+**Property Oversight:**
+- All property listings management
+- Content moderation tools
+- Quality assurance workflows
+- Featured property management
+- Property verification system
+- Bulk property operations
+
+**Payment & Financial Administration:**
+- Transaction monitoring dashboard
+- Payment dispute resolution
+- Fraud detection and prevention
+- Financial reporting and analytics
+- Paystack integration management
+- Refund and chargeback handling
+
+**Chat & Communication Oversight:**
+- Platform-wide chat monitoring
+- Automated moderation system
+- Escalation queue management
+- Safety and security enforcement
+- Report investigation tools
+- Communication analytics
+
+**System Administration:**
+- Platform configuration settings
+- Feature flag management
+- API key and integration management
+- Performance monitoring
+- Security audit logs
+- Backup and recovery tools
+
+**Analytics & Reporting:**
+- Comprehensive platform analytics
+- Custom report generation
+- Data export capabilities
+- Business intelligence dashboard
+- Market trend analysis
+- Performance optimization insights
+
+**Security Management:**
+- Access control administration
+- Security incident response
+- Audit trail monitoring
+- Compliance management
+- Privacy controls
+- Risk assessment tools
+
+### FULL PLATFORM PERMISSIONS:
+✅ Complete platform access and control
+✅ User management and role assignment
+✅ Property content moderation
+✅ Financial transaction oversight
+✅ System configuration and settings
+✅ Security and compliance management
+✅ Analytics and reporting access
+✅ API and integration management
+✅ Support and dispute resolution
+✅ Platform feature development
+
+---
+
+## COMMON FEATURES ACROSS ALL ROLES:
+
+### MOBILE OPTIMIZATION:
+- Responsive design adapting to mobile screens
+- Touch-friendly interface elements
+- Bottom tab navigation on mobile
+- Swipe gestures for image galleries
+- Pull-to-refresh functionality
+- Offline capability for core features
+
+### SECURITY FEATURES:
+- Two-factor authentication
+- Secure payment processing
+- Data encryption
+- Privacy controls
+- Safe browsing indicators
+- Report and block functionality
+
+### REAL-TIME FEATURES:
+- Live chat with instant messaging
+- Real-time notifications
+- WebSocket connectivity status
+- Push notifications (mobile)
+- Live property availability updates
+
+### ACCESSIBILITY:
+- Screen reader compatibility
+- Keyboard navigation support
+- High contrast mode
+- Font size adjustments
+- Color blind friendly design
+
+### PERFORMANCE FEATURES:
+- Lazy loading for images and components
+- Virtualized lists for large datasets
+- Progressive web app capabilities
+- Offline functionality
+- Fast search with debouncing
+
+---
+
+## VISUAL DESIGN SYSTEM:
+
+### COLOR THEMES:
+- **Default Theme:** Clean whites and grays with blue accents
+- **Dark Mode:** Dark backgrounds with light text
+- **Blue Theme:** Professional blue color scheme
+- **Green Theme:** Nature-inspired green palette
+- **Purple Theme:** Modern purple aesthetic
+- **Orange Theme:** Warm orange tones
+
+### TYPOGRAPHY:
+- Modern, readable font system
+- Responsive text scaling
+- Clear hierarchy with headings
+- Proper contrast ratios
+- Multi-language support
+
+### COMPONENT DESIGN:
+- Material Design inspired components
+- Smooth animations and transitions
+- Glass morphism effects
+- 3D transformations
+- Gradient accents
+- Loading states and skeletons
+
+---
+
+## NOTIFICATION SYSTEM:
+
+### USER NOTIFICATIONS:
+- Property price changes
+- New similar properties
+- Booking confirmations
+- Payment receipts
+- Chat messages
+
+### HOST NOTIFICATIONS:
+- New booking requests
+- Guest messages
+- Property performance updates
+- Payment notifications
+- Calendar updates
+
+### MANAGER NOTIFICATIONS:
+- Team activity updates
+- Client communications
+- Portfolio performance
+- System alerts
+- Escalated issues
+
+### ADMIN NOTIFICATIONS:
+- System alerts
+- Security incidents
+- Platform metrics
+- User reports
+- Technical issues
+
+---
+
+This role-based interface design ensures that each user type has access to appropriate features while maintaining security and usability. The progressive permission system allows users to upgrade their roles as needed, with each level building upon the previous one's capabilities.
+
+The interface is designed to be intuitive, powerful, and scalable, supporting PropertyHub's growth from a simple property listing platform to a comprehensive real estate ecosystem.
