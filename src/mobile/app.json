@@ -1,0 +1,141 @@
+{
+  "expo": {
+    "name": "PropertyHub",
+    "slug": "propertyhub-mobile",
+    "version": "3.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.propertyhub.mobile",
+      "buildNumber": "3.0.0",
+      "deploymentTarget": "13.4",
+      "infoPlist": {
+        "NSCameraUsageDescription": "PropertyHub needs camera access to take photos of properties",
+        "NSMicrophoneUsageDescription": "PropertyHub needs microphone access for voice messages",
+        "NSLocationWhenInUseUsageDescription": "PropertyHub needs location access to show nearby properties",
+        "NSPhotoLibraryUsageDescription": "PropertyHub needs photo library access to select property images",
+        "CFBundleURLTypes": [
+          {
+            "CFBundleURLName": "propertyhub-mobile",
+            "CFBundleURLSchemes": ["propertyhub"]
+          }
+        ]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.propertyhub.mobile",
+      "versionCode": 3,
+      "compileSdkVersion": 34,
+      "targetSdkVersion": 34,
+      "minSdkVersion": 23,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.VIBRATE",
+        "android.permission.WAKE_LOCK",
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ],
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "data": [
+            {
+              "scheme": "propertyhub"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#030213",
+          "defaultChannel": "default",
+          "sounds": ["./assets/notification-sound.wav"]
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow PropertyHub to access your camera to take photos of properties.",
+          "microphonePermission": "Allow PropertyHub to access your microphone for video recording.",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow PropertyHub to use your location to show nearby properties.",
+          "isIosBackgroundLocationEnabled": false,
+          "isAndroidBackgroundLocationEnabled": false
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow PropertyHub to access your photos to upload property images.",
+          "savePhotosPermission": "Allow PropertyHub to save photos to your library.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "PropertyHub needs access to your photo library to select property images.",
+          "cameraPermission": "PropertyHub needs access to your camera to take property photos."
+        }
+      ]
+    ],
+    "scheme": "propertyhub",
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "propertyhub-mobile-project"
+      },
+      "supabaseUrl": "YOUR_SUPABASE_URL",
+      "supabaseAnonKey": "YOUR_SUPABASE_ANON_KEY"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/propertyhub-mobile-project"
+    },
+    "owner": "your-expo-username"
+  }
+}
